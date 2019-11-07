@@ -19,7 +19,7 @@
 
 * Track B: 첫번째 스터디 논문 선정 
   - 뭐읽을지 찾아볼게요: 김명찬
-    - Word2Vec
+    - Word2Vec : https://papers.nips.cc/paper/5021-distributed-representations-of-words-and-phrases-and-their-compositionality.pdf
     - BERT
     - GAN (요새 졸라 많은데... 뭘보지?)
     - VAE (VQ-VAE)
