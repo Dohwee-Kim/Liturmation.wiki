@@ -2,7 +2,7 @@
 # 1주차 
 
 * Track A: 진행 계획 수립 및 라이브러리 테스트  
- - 기본적으로 https://github.com/DonghyungKo/NLP_sentiment_classification?fbclid=IwAR2TkJ8skAWw5P8XGfz5exiUkCnnv-yLD4Sj8-Vsyi3G2CafZcQhCNLW7dM 따라가 보면서 기도버전을 실습해보는걸로.
+  - 기본적으로 https://github.com/DonghyungKo/NLP_sentiment_classification?fbclid=IwAR2TkJ8skAWw5P8XGfz5exiUkCnnv-yLD4Sj8-Vsyi3G2CafZcQhCNLW7dM 따라가 보면서 기도버전을 실습해보는걸로.
 
   * 실행 환경 셋업
  - Jupyter  
