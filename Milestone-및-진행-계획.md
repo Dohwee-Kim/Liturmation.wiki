@@ -18,7 +18,9 @@
     - Scikit-learn : 0.20.2
 
 * Track B: 첫번째 스터디 논문 선정 
-  - 뭐읽을지 찾아볼게요: 김명찬
+  - 해설 포스팅 찾아오기 (읽어보고 이해 잘되는거 추천)
+  - 논문 리딩 중간에 꼭 알아야 할게 있으면 그 논문 넘어갔다가 오기  
+  - 논문 리스트 작성: 김명찬
     - Word2Vec : https://papers.nips.cc/paper/5021-distributed-representations-of-words-and-phrases-and-their-compositionality.pdf
     - BERT
     - GAN (요새 졸라 많은데... 뭘보지?)
