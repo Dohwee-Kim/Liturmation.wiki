@@ -14,7 +14,7 @@
     - Anaconda3  
     - Python 3.7  
     - Env name: liturmation  
-    - Pytorch: 1.0
+    - Pytorch: 1.3
     - Scikit-learn : 0.20.2
 
 * Track B: 첫번째 스터디 논문 선정 
